@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>memolu — サポート</title>
+<style>
+  :root { --accent:#30b0c7; --fg:#1c1c1e; --muted:#6c6c70; --bg:#f2f2f7; --card:#fff; --line:rgba(0,0,0,.08); }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#f2f2f7; --muted:#98989d; --bg:#000; --card:#1c1c1e; --line:rgba(255,255,255,.12); }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:0 20px 64px; background:var(--bg); color:var(--fg);
+         font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif; }
+  .wrap { max-width:680px; margin:0 auto; }
+  header { padding:56px 0 32px; }
+  h1 { font-size:34px; margin:0 0 6px; letter-spacing:-.02em; }
+  .tag { color:var(--muted); font-size:17px; margin:0; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:18px;
+            padding:22px 24px; margin:0 0 18px; }
+  h2 { font-size:20px; margin:0 0 12px; }
+  h3 { font-size:16px; margin:20px 0 6px; }
+  p, li { color:var(--fg); }
+  ul { padding-left:1.2em; margin:8px 0; }
+  a { color:var(--accent); }
+  .muted { color:var(--muted); font-size:14px; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding-top:28px; }
+  nav a { display:inline-block; margin-right:16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>memolu</h1>
+    <p class="tag">完全ローカルの安心メモ帳</p>
+  </header>
+
+  <section>
+    <h2>memolu について</h2>
+    <p>memolu は、書いたメモがすべて端末の中だけに保存される iPhone 用のメモ帳アプリです。ネットワーク通信を行わないため、メモが端末の外に出ることはありません。</p>
+    <ul>
+      <li>右下のボタンから、キーボード入力・音声入力をすぐに開始</li>
+      <li>シークレットモード（Face ID / パスコードでロック、本文は端末内で暗号化）</li>
+      <li>本文中の URL を自動でリンク化（開く / コピー）</li>
+      <li>JSON での書き出し・読み込み（パスワード暗号化に対応）</li>
+      <li>ライト / ダーク表示に対応</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+
+    <h3>音声入力が反応しません</h3>
+    <p>iOS の「設定」→「memolu」で、<b>マイク</b>と<b>音声認識</b>の両方が許可されているかご確認ください。memolu の音声認識は端末内でのみ行われるため、端末内認識に対応していない環境ではマイクボタンが表示されません。</p>
+
+    <h3>データはどこに保存されますか</h3>
+    <p>メモは端末内にのみ保存されます。サーバーへの送信や外部への共有は行いません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+    <h3>機種変更するとデータはどうなりますか</h3>
+    <p>データは端末内に保存されているため、iCloud バックアップから復元した場合を除き、自動では引き継がれません。移行したいときは「⋮」→「書き出す（エクスポート）」で JSON ファイルに書き出し、新しい端末で「読み込む（インポート）」してください。</p>
+
+    <h3>シークレットのメモが開けません</h3>
+    <p>シークレットの表示には Face ID またはパスコードによる認証が必要です。アプリを離れると自動的に再ロックされます。認証に失敗する場合は、iOS の「設定」→「Face ID とパスコード」の状態をご確認ください。</p>
+
+    <h3>書き出したファイルのパスワードを忘れました</h3>
+    <p>暗号化したファイルはパスワードなしでは復号できません。パスワードは失われると復元できないため、大切に保管してください。</p>
+  </section>
+
+  <section>
+    <h2>お問い合わせ</h2>
+    <p>ご質問・不具合のご報告はこちらまでお願いします。</p>
+    <p><a href="mailto:tsuyoshi.hamanaka@gmail.com">tsuyoshi.hamanaka@gmail.com</a></p>
+    <p class="muted">お使いの iOS のバージョンと、症状が起きたときの操作手順を添えていただけると調査がスムーズです。</p>
+  </section>
+
+  <nav><a href="privacy.html">プライバシーポリシー</a></nav>
+  <footer>© 2026 Tsuyoshi Hamanaka</footer>
+</div>
+</body>
+</html>
